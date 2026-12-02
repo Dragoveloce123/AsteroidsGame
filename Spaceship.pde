@@ -1,13 +1,11 @@
-
 public class Spaceship extends Floater {
 
   public Spaceship() {
 
     corners = 7;
 
-    
     xCorners = new int[] {
-      18,  // Front tip
+      18,
       -8,
       -13,
       -13,
@@ -70,5 +68,13 @@ public class Spaceship extends Floater {
     myYspeed = 0;
 
     myPointDirection = Math.random() * 360;
+  }
+
+  public double getX() {
+    return myCenterX;
+  }
+
+  public double getY() {
+    return myCenterY;
   }
 }
